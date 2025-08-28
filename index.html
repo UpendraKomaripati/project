@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./calculator.css">
+</head>
+
+<body>
+    <div class="calculator">
+        <input type=" number" placeholder="0" id="Display" readonly>
+        <div class="btn">
+            <button class="opbtn" onclick=" Clear()">AC</button>
+
+            <button onclick="addTODislpay('7')">7</button>
+            <button onclick="addTODislpay('8')">8</button>
+            <button onclick="addTODislpay('9')">9</button>
+            <button class="opbtn" onclick="addTODislpay('-')">-</button>
+            <button onclick="addTODislpay('4')">4</button>
+            <button onclick="addTODislpay('5')">5</button>
+            <button onclick="addTODislpay('6')">6</button>
+            <button class="opbtn" onclick="addTODislpay('*')">*</button>
+            <button onclick="addTODislpay('1')">1</button>
+            <button onclick="addTODislpay('2')">2</button>
+            <button onclick="addTODislpay('3')">3</button>
+            <button class="opbtn" onclick="addTODislpay('/')">/</button>
+            <button onclick="addTODislpay('0')">0</button>
+            <button onclick="addTODislpay('.')">.</button>
+            <button class="opbtn" onclick="addTODislpay('+')">+</button>
+            <button class="opbtn" onclick="CALCULATE()">=</button>
+            <button class="opbtn" onclick="addTODislpay('%')">%</button>
+            <button class="opbtn" onclick="addTODislpay('+/-')">+/-</button>
+            <button class="opbtn" onclick="backWard('BK')"><i class="fa solid fa-delete-left"></i></button>
+        </div>
+    </div>
+    <script>
+        const dis = document.getElementById("Display");
+        function addTODislpay(input) {
+            dis.value += input;
+        }
+        function CALCULATE() {
+            dis.value = eval(dis.value);
+
+        }
+        function Clear() {
+            dis.value = " "
+
+        }
+        function backWard(){
+            dis.value =dis.value.slice(0,-1);
+        }
+
+    </script>
+</body>
+
+</html>
